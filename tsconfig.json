@@ -9,6 +9,7 @@
     { "path": "packages/router" },
     { "path": "packages/testing" },
     { "path": "packages/prerender" },
+    { "path": "packages/query" },
     { "path": "packages/graphql-server" },
     { "path": "packages/forms" },
     { "path": "packages/codemods" }
